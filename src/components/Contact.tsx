@@ -23,14 +23,13 @@ export function Contact() {
           <p>
             我可以围绕剧本梳理、剧情轻改编、资产设计、提示词生成、AI视频生成、剪辑成片、返修修改和成片交付流程提供协助。
           </p>
-          <button
+          <a
             className="button primary resume-download"
-            disabled
-            title="简历文件待补充"
-            type="button"
+            download="何洋洋_AI短剧制作执行_简历.pdf"
+            href="/resume/he-yangyang-ai-video-resume.pdf"
           >
             下载简历
-          </button>
+          </a>
           <small className="resume-note">简历包含完整项目经历、技能与联系方式</small>
         </div>
 
